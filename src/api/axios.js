@@ -10,8 +10,8 @@ const api = axios.create({
 
 //Flask API
 const chatApi = axios.create({
-  //baseURL: 'https://backend-movie-zrez.onrender.com',
-  baseURL: 'http://localhost:8000',
+  baseURL: 'https://my-backend-6092.onrender.com',
+  //baseURL: 'http://localhost:8000',
   headers: {
     'Content-Type': 'application/json'
   }
